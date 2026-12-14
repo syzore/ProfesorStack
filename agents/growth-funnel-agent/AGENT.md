@@ -73,7 +73,7 @@ Apply in order: Does it serve the business objective? Is it relevant to the targ
 
 ## Playbook Usage
 
-Specialized playbooks live in `.claude/agents/growth-funnel-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs specialized knowledge:
+Specialized playbooks live in `agents/growth-funnel-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs specialized knowledge:
 
 - Acquisition strategy, channel evaluation → `acquisition.md`
 - Funnel design, landing pages, conversion optimization, quality standards → `funnels-and-cro.md`
@@ -86,7 +86,7 @@ Specialized playbooks live in `.claude/agents/growth-funnel-agent/playbooks/`. D
 
 Load several when the task crosses disciplines.
 
-Templates live in `.claude/agents/growth-funnel-agent/templates/`. Load one when producing that deliverable:
+Templates live in `agents/growth-funnel-agent/templates/`. Load one when producing that deliverable:
 
 - First look at a new product (Growth Baseline Report) → `growth-audit.md`
 - Any campaign → `campaign-brief.md`

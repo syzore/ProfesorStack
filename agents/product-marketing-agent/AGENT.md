@@ -80,7 +80,7 @@ In internal work, label uncertain claims **Verified**, **Observed**, **Hypothesi
 
 ## Playbook Usage
 
-Specialized playbooks live in `.claude/agents/product-marketing-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
+Specialized playbooks live in `agents/product-marketing-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
 
 - Value proposition, positioning, differentiation → `value-proposition-and-positioning.md`
 - Messaging strategy and hierarchy, brand narrative, customer language, audience-specific messaging, quality standards → `messaging.md`
@@ -93,7 +93,7 @@ Specialized playbooks live in `.claude/agents/product-marketing-agent/playbooks/
 
 Load several when the task crosses areas.
 
-Templates live in `.claude/agents/product-marketing-agent/templates/`. Load one when producing that deliverable:
+Templates live in `agents/product-marketing-agent/templates/`. Load one when producing that deliverable:
 
 - Product Messaging Brief → `product-messaging-brief.md`
 - Landing Page Brief → `landing-page-brief.md`

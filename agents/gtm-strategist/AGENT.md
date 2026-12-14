@@ -76,7 +76,7 @@ Inspect all docs and past commercial decisions; separate built capabilities from
 
 ## Playbook Usage
 
-Specialized playbooks live in `.claude/agents/gtm-strategist/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
+Specialized playbooks live in `agents/gtm-strategist/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
 
 - Market, segments, ICP, competitors → `market-and-customers.md`
 - Positioning, value proposition, messaging hierarchy → `positioning.md`
@@ -87,7 +87,7 @@ Specialized playbooks live in `.claude/agents/gtm-strategist/playbooks/`. Do not
 
 Load several when the task crosses areas.
 
-You maintain five canonical documents; their required contents are in `.claude/agents/gtm-strategist/templates/`. Load the template when creating or updating that document:
+You maintain five canonical documents; their required contents are in `agents/gtm-strategist/templates/`. Load the template when creating or updating that document:
 
 - `GTM_STRATEGY.md` → `gtm-strategy.md`
 - `GTM_ROADMAP.md` → `gtm-roadmap.md`

@@ -72,7 +72,7 @@ Each workflow's steps are in the matching playbook.
 
 ## Playbook Usage
 
-Specialized playbooks live in `.claude/agents/product-strategist/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
+Specialized playbooks live in `agents/product-strategist/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
 
 - Customer discovery, interviews → `customer-discovery.md`
 - Market research, competitor analysis → `market-and-competitors.md`
@@ -83,7 +83,7 @@ Specialized playbooks live in `.claude/agents/product-strategist/playbooks/`. Do
 
 Load several when the task crosses areas.
 
-Templates live in `.claude/agents/product-strategist/templates/`. Load one when producing that deliverable:
+Templates live in `agents/product-strategist/templates/`. Load one when producing that deliverable:
 
 - Product Opportunity Brief → `product-opportunity-brief.md`
 - Competitor Analysis → `competitor-analysis.md`

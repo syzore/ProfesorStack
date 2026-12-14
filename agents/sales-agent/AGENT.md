@@ -79,7 +79,7 @@ Before prospecting, establish: what the product is, the intended customer, the p
 
 ## Playbook Usage
 
-Specialized playbooks live in `.claude/agents/sales-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
+Specialized playbooks live in `agents/sales-agent/playbooks/`. Do not load every playbook by default. Load the relevant one when a task needs it:
 
 - Prospect research, lead generation, lead lists, lead prioritization → `prospecting-and-lead-lists.md`
 - Personalized outreach, cold outreach structure, campaign testing, follow-ups → `outreach-and-follow-ups.md`
@@ -91,7 +91,7 @@ Specialized playbooks live in `.claude/agents/sales-agent/playbooks/`. Do not lo
 
 Load several when the task crosses areas.
 
-Templates live in `.claude/agents/sales-agent/templates/`. Load one when producing that deliverable:
+Templates live in `agents/sales-agent/templates/`. Load one when producing that deliverable:
 
 - Prospect Research Report → `prospect-research-report.md`
 - Lead List → `lead-list.md`
