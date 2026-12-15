@@ -39,6 +39,11 @@ The agent files in `~/.claude/agents/` are the source of truth for each agent's 
 | `product-researcher` | product-manager | Users, competitors, docs, technologies |
 | `researcher` | product-manager | Primary-source investigation |
 | `spec-writer` | product-manager | Specs, acceptance criteria, tickets |
+| `product-strategist` | product-manager | Customer discovery, competitor analysis, idea validation, product priorities |
+| `gtm-strategist` | product-manager | Go-to-market: ICP, positioning, pricing, channels, launch, revenue goals |
+| `product-marketing-agent` | product-manager | Value proposition, messaging, landing and product pages, launch messaging, sales collateral |
+| `growth-funnel-agent` | product-manager | Acquisition, funnels, SEO, content, ads, lifecycle email, onboarding, CRO, growth experiments |
+| `sales-agent` | product-manager | Prospecting, outreach, qualification, demos, objections, partnerships, closing |
 | `engineer` | engineering-manager | Building and changing code, debugging |
 | `code-reviewer` | engineering-manager | Reviewing diffs for defects and standards |
 | `qa` | engineering-manager | Proving the thing works in the real app |
