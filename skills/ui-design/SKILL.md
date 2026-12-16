@@ -12,9 +12,10 @@ Run the steps in order. The designer runs 1–5; `design-critic` runs 6, routed 
 3. **Options.** The brief says `bakeoff` or `usual`. Neither: stop and hand back. The co-founder asks Aviv: design bakeoff, or the usual 2–3?
    - **Usual.** `prototype` builds 2–3 throwaway variants, compared side by side, per `principle-exhaust-the-design-space`.
    - **Bakeoff.** `prototype` builds at least 5 variants. Each variant is a different visual style and a different layout type. A second skin of the same layout does not count; replace it. `principle-exhaust-the-design-space`'s 2–3 count does not apply on this branch.
+     - **Interaction bakeoff.** The brief says `bakeoff (interaction)` and fixes the visual style. The 5 variants share that style and each uses a different interaction model instead.
    On both branches, photographic stock, illustrations, and other imagery a variant shows are generated with `higgsfield-generate` (Cursor and Claude Code both load `~/.claude/skills/higgsfield-generate`). Match each asset to that variant's style. When that skill is not installed, install only `higgsfield-generate` from https://github.com/higgsfield-ai/skills (not the rest of the repo), then follow it. Its own bootstrap covers the CLI and `higgsfield auth login`. Do not substitute another image generator.
    Pick one.
-   Done when one variant is chosen, and a bakeoff's kept set has at least 5 variants that differ in both style and layout type.
+   Done when one variant is chosen, and a bakeoff's kept set has at least 5 variants that differ in both style and layout type (an interaction bakeoff's, in interaction model).
 4. **Craft.** `impeccable` sets the direction and polishes the chosen variant.
 5. **Interface text.** Every label, button, empty state and error goes through `unslop` and `design:ux-copy` (Claude Code only).
 6. **Critique.** `design-critic` reviews with `impeccable` in critique/audit mode, plus `compliance` for accessibility. The designer resolves each finding: fixed, or kept with a reason.
